@@ -2,4 +2,4 @@ Welcome to the under realm, this spirit world sits between the planes of heaven 
 
 This wiki is a WIP and will be updated as the mod develops
 
-For planned release versions please check [Version-support-and-planed-releases]
+For planned release versions please check [Planed releases](https://github.com/mathew653/Underrealm/wiki/Version-support-and-planed-releases)
